@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Dre Harm">
+    <title>Unit Converter</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="javascript.js"></script>
+</head>
+<body>
+    <h3>Length Converter</h3>
+    <form id="lengthUnitsConversion">
+        <label for="lengthFromUnit">Starting unit:</label>
+        <input type="text" name="inputBoxFromValue" value="">
+        <select name="lengthFromUnit" id="lengthFromUnit">
+            <option value="inch">Inch</option>
+            <option value="feet">Feet</option>
+            <option value="centimeter">Centimeter</option>
+            <option value="meter">Meter</option>
+        </select>
+        <p></p>
+        <label for="lengthToUnit">Ending unit:</label>
+        <input type="text" name="lengthOutput" value="" id="lengthOutput" readonly disabled>
+        <select name="lengthToUnit" id="lengthToUnit">
+            <option value="inch">Inch</option>
+            <option value="feet">Feet</option>
+            <option value="centimeter">Centimeter</option>
+            <option value="meter">Meter</option>
+        </select>
+        <br>
+        <input type="button" name="submitLengthConversion" value="Convert" onclick="readLengthConversion();">
+    </form>
+
+    <h3>Weight Converter</h3>
+    <form id="weightUnitsConversion">
+        <label for="weightFromUnit">Starting unit:</label>
+        <input type="text" name="inputBoxFromValue" value="">
+        <select name="weightFromUnit" id="weightFromUnit">
+            <option value="pound">Pound</option>
+            <option value="ounce">Ounce</option>
+            <option value="kilogram">Kilogram</option>
+            <option value="gram">Gram</option>
+        </select>
+        <p></p>
+        <label for="weightToUnit">Ending unit:</label>
+        <input type="text" name="weightOutput" value="" id="weightOutput" readonly disabled>
+        <select name="weightToUnit" id="weightToUnit">
+            <option value="pound">Pound</option>
+            <option value="ounce">Ounce</option>
+            <option value="kilogram">Kilogram</option>
+            <option value="gram">Gram</option>
+        </select>
+        <br>
+        <input type="button" name="submitLengthConversion" value="Convert" onclick="readWeightConversion();">
+    </form>
+
+    <h3>Area Converter</h3>
+    <form id="areaUnitsConversion">
+        <label for="areaFromUnit">Starting unit:</label>
+        <input type="text" name="inputBoxFromValue" value="">
+        <select name="areaFromUnit" id="areaFromUnit">
+            <option value="in^2">in^2</option>
+            <option value="ft^2">ft^2</option>
+            <option value="yd^2">yd^2</option>
+        </select>
+        <p></p>
+        <label for="areaToUnit">Ending unit:</label>
+        <input type="text" name="areaOutput" value="" id="areaOutput" readonly disabled>
+        <select name="areaToUnit" id="areaToUnit">
+            <option value="in^2">in^2</option>
+            <option value="ft^2">ft^2</option>
+            <option value="yd^2">yd^2</option>
+        </select>
+        <br>
+        <input type="button" name="submitLengthConversion" value="Convert" onclick="readAreaConversion();">
+    </form>
+
+    <h3>Volume Converter</h3>
+    <form id="volumeUnitsConversion">
+        <label for="volumeFromUnit">Starting unit:</label>
+        <input type="text" name="inputBoxFromValue" value="">
+        <select name="volumeFromUnit" id="volumeFromUnit">
+            <option value="in^3">in^3</option>
+            <option value="ft^3">ft^3</option>
+            <option value="yd^3">yd^3</option>
+        </select>
+        <p></p>
+        <label for="volumeToUnit">Ending unit:</label>
+        <input type="text" name="volumeOutput" value="" id="volumeOutput" readonly disabled>
+        <select name="volumeToUnit" id="volumeToUnit">
+            <option value="in^3">in^3</option>
+            <option value="ft^3">ft^3</option>
+            <option value="yd^3">yd^3</option>
+        </select>
+        <br>
+        <input type="button" name="submitLengthConversion" value="Convert" onclick="readVolumeConversion();">
+    </form>
+
+    <h3>Temperature Converter</h3>
+    <form id="temperatureConversion">
+        <label for="temperatureFromUnit">Starting unit:</label>
+        <input type="text" name="inputBoxFromValue" value="">
+        <select name="temperatureFromUnit" id="temperatureFromUnit">
+            <option value="celsius">Celsius</option>
+            <option value="fahrenheit">Fahrenheit</option>
+            <option value="kelvin">Kelvin</option>
+        </select>
+        <p></p>
+        <label for="temperatureToUnit">Ending unit:</label>
+        <input type="text" name="temperatureOutput" value="" id="temperatureOutput" readonly disabled>
+        <select name="temperatureToUnit" id="temperatureToUnit">
+            <option value="celsius">Celsius</option>
+            <option value="fahrenheit">Fahrenheit</option>
+            <option value="kelvin">Kelvin</option>
+        </select>
+        <br>
+        <input type="button" name="submitLengthConversion" value="Convert" onclick="readTemperatureConversion();">
+    </form>
+    <footer>
+        <p>© Dre Harm 2025</p>
+        <p>philosophy - <i>AI has and never will be used on this site</i></p>
+    </footer>
+</body>
+</html>

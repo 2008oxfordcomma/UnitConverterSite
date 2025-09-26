@@ -1,0 +1,20 @@
+* {
+    color: white;
+}
+
+body {
+    display: flexbox;
+    justify-content: center;
+    align-content: center;
+    background-color: black;
+}
+
+input {
+    background-color: black;
+    color: white;
+}
+
+select {
+    color: white;
+    background: black;
+}
